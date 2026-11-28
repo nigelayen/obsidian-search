@@ -71,3 +71,7 @@ Everything runs locally. The workflow makes no network requests.
 ```
 
 Alfred copies a workflow when importing it, so rebuild and re-import after making changes. Edit the workflow in `build.py`, because changes made in Alfred's editor are not written back to the repository.
+
+## License
+
+[MIT](LICENSE)
