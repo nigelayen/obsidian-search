@@ -23,6 +23,8 @@ with tempfile.TemporaryDirectory() as v:
     assert [i["title"] for i in items] == ["mole-utility", "other"], items
     assert unquote(items[0]["arg"].split("path=")[1]) == os.path.join(v, "a/mole-utility.md")
     assert "utility" in items[1]["subtitle"]
+    # a file-type item makes Alfred collapse "obsidian://" to "obsidian:/"
+    assert "type" not in items[0]
     assert len(ob.filter_json(v, "")["items"]) == 3
     assert ob.filter_json(v, "zzz")["items"][0]["valid"] is False
     assert ob.filter_json(v + "/nope", "")["items"][0]["valid"] is False

@@ -78,7 +78,6 @@ def item(path, rel, snip):
         "title": title,
         "subtitle": f"{folder}  ·  {snip}" if snip else folder,
         "arg": url,
-        "type": "file:skipcheck",
         "quicklookurl": path,
         "action": {"file": path},
         "icon": {"type": "fileicon", "path": "/Applications/Obsidian.app"},
