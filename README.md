@@ -16,7 +16,9 @@ Full-text search of an [Obsidian](https://obsidian.md) vault from [Alfred](https
 
 ## Install
 
-From the repository folder:
+[Download the latest release](https://github.com/nigelayen/obsidian-search/releases/latest/download/ObsidianSearch.alfredworkflow) and open the file.
+
+Or build it from the repository folder:
 
 ```sh
 /usr/bin/python3 build.py
