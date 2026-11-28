@@ -75,3 +75,5 @@ Alfred copies a workflow when importing it, so rebuild and re-import after makin
 ## License
 
 [MIT](LICENSE)
+
+The licence does not cover the icon (`src/icon.png`, packaged as `icon.png`). It is the Obsidian app icon and belongs to its owner. This project is not affiliated with or endorsed by Obsidian.

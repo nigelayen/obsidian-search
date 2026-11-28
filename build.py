@@ -56,7 +56,7 @@ plist = {
     "name": "Obsidian Search",
     "description": "Full-text search of an Obsidian vault",
     "createdby": "",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "readme": "`ob words` searches note names, folders and text.\n\n"
               "* ↩ Open in Obsidian\n* ⌘↩ Reveal in Finder\n* ⌥↩ Copy wikilink\n"
               "* ⌃↩ Preview in Alfred\n* ⇧ Quick Look",
@@ -84,6 +84,7 @@ if __name__ == "__main__":
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("info.plist", plistlib.dumps(plist))
         z.write(os.path.join(HERE, "src", "ob.py"), "ob.py")
+        z.write(os.path.join(HERE, "LICENSE"), "LICENSE")
         info = zipfile.ZipInfo("preview")
         info.external_attr = 0o100755 << 16
         z.writestr(info, PREVIEW)
