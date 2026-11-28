@@ -25,9 +25,11 @@ objects = [
         "type": 11, "scriptfile": "", "script": '/usr/bin/python3 ob.py filter "$1"',
         "scriptargtype": 1, "escaping": 0,
     }, 3),
-    obj("OPEN", "action.openurl", {
-        "url": "{query}", "browser": "", "spaces": "", "skipqueryencode": True, "skipvarencode": True,
-    }),
+    # arg is a complete obsidian:// URL
+    obj("OPEN", "action.script", {
+        "type": 11, "scriptfile": "", "scriptargtype": 1, "escaping": 0, "concurrently": False,
+        "script": '/usr/bin/open "$1"',
+    }, 2),
     obj("REVEAL", "action.revealfile", {"path": ""}),
     obj("COPY", "output.clipboard", {
         "clipboardtext": "{query}", "autopaste": False, "transient": False, "ignoredynamicplaceholders": True,
