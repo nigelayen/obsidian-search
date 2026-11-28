@@ -28,7 +28,7 @@ Then set the **Vault Folder** in the workflow's configuration.
 | Setting | Default | Purpose |
 |---|---|---|
 | Keyword | `ob` | Starts a search. Change it if another workflow already uses it. |
-| Vault Folder | `~/nigel-obs` | The vault to search. Change this to yours. |
+| Vault Folder | None (required) | The vault to search, passed to the script as `vault_path`. |
 
 ## Usage
 

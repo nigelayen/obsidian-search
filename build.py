@@ -71,7 +71,7 @@ plist = {
         {"type": "textfield", "variable": "keyword", "label": "Keyword", "description": "",
          "config": {"default": "ob", "placeholder": "ob", "required": True, "trim": True}},
         {"type": "filepicker", "variable": "vault_path", "label": "Vault Folder", "description": "",
-         "config": {"default": "~/nigel-obs", "placeholder": "", "required": True, "filtermode": 1}},
+         "config": {"default": "", "placeholder": "Your Obsidian vault folder", "required": True, "filtermode": 1}},
     ],
 }
 

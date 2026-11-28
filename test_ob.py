@@ -26,5 +26,6 @@ with tempfile.TemporaryDirectory() as v:
     assert len(ob.filter_json(v, "")["items"]) == 3
     assert ob.filter_json(v, "zzz")["items"][0]["valid"] is False
     assert ob.filter_json(v + "/nope", "")["items"][0]["valid"] is False
+    assert "Not set" in ob.filter_json("", "")["items"][0]["subtitle"]
     assert ob.preview(os.path.join(v, "a/mole-utility.md"))["response"] == "body"
 print("ok")

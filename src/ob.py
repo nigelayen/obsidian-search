@@ -93,7 +93,7 @@ def item(path, rel, snip):
 
 def filter_json(vault, query):
     if not os.path.isdir(vault):
-        items = [{"title": "Vault folder not found", "subtitle": f"{vault} (set it in Configure Workflow)", "valid": False}]
+        items = [{"title": "Vault folder not found", "subtitle": f"{vault or 'Not set'} (set it in Configure Workflow)", "valid": False}]
     else:
         items = [item(*r) for r in search(vault, query)] or [
             {"title": "No matching notes", "subtitle": query, "valid": False}
@@ -112,5 +112,5 @@ if __name__ == "__main__":
     if mode == "preview":
         print(json.dumps(preview(arg)))
     else:
-        vault = os.path.expanduser(os.environ.get("vault_path") or "~/nigel-obs")
+        vault = os.path.expanduser(os.environ.get("vault_path", ""))
         print(json.dumps(filter_json(vault, arg)))
