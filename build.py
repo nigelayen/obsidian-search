@@ -55,8 +55,8 @@ plist = {
     "bundleid": "local.obsidian-search",
     "name": "Obsidian Search",
     "description": "Full-text search of an Obsidian vault",
-    "createdby": "",
-    "version": "1.0.1",
+    "createdby": "Nigel Ayen",
+    "version": "1.0.2",
     "readme": "`ob words` searches note names, folders and text.\n\n"
               "* ↩ Open in Obsidian\n* ⌘↩ Reveal in Finder\n* ⌥↩ Copy wikilink\n"
               "* ⌃↩ Preview in Alfred\n* ⇧ Quick Look",
